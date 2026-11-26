@@ -3,45 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KosugeDev - Independent Game Developer</title>
-    <meta name="google-site-verification" content="etKgloN2OGn6TWaRRwwT6mGRM2udqVC9HcwxUWYcNAc" />
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: #0d1117;
-            color: #c9d1d9;
-            text-align: center;
-            padding: 50px 20px;
-        }
-        h1 { color: #58a6ff; }
-        a {
-            color: #58a6ff;
-            text-decoration: none;
-            border: 1px solid #30363d;
-            padding: 10px 20px;
-            border-radius: 6px;
-            display: inline-block;
-            margin-top: 20px;
-        }
-        a:hover { background-color: #161b22; }
-    </style>
-</head>
-<body>
-    <h1>KosugeDev</h1>
-    <p>Independent Mobile Game & Systems Developer</p>
-    <a href="https://play.google.com/store/apps/dev?id=5376851216452922852">Google Play Store</a>
-</body>
-</html>
-
-
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KosugeDev — Mobile Game & Systems Developer</title>
-    <meta name="google-site-verification" content="..." />
+    <meta name="google-site-verification" content="etKgloN2OGn6TWaRRwwT6mGRM2udqVC9HcwxUWYcNAc" />
     <style>
         :root {
             --bg-main: #0d1117;
@@ -277,7 +240,7 @@
                 Building performance-oriented 3D mobile games in Unity and lightweight native Windows applications in C# / .NET.
             </p>
             <div class="social-links">
-                <a href="YOUR_GOOGLE_PLAY_DEVELOPER_URL" class="btn btn-primary" target="_blank" rel="noopener">
+                <a href="https://play.google.com/store/apps/dev?id=5376851216452922852" class="btn btn-primary" target="_blank" rel="noopener">
                     Google Play Store
                 </a>
                 <a href="https://github.com/KosugeDev" class="btn btn-secondary" target="_blank" rel="noopener">
@@ -308,8 +271,8 @@
                         </div>
                     </div>
                     <div class="card-links">
-                        <a href="YOUR_TIME_BREAKER_PLAY_STORE_URL" target="_blank" rel="noopener">Google Play →</a>
-                        <a href="https://github.com/KosugeDev/YOUR_TIME_BREAKER_REPO" target="_blank" rel="noopener">Architecture →</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.kosuge.timebreaker" target="_blank" rel="noopener">Google Play →</a>
+                        <a href="https://github.com/KosugeDev/time-breaker-technical-overview" target="_blank" rel="noopener">Architecture →</a>
                     </div>
                 </article>
 
@@ -336,11 +299,11 @@
                     </div>
                 </article>
 
-                <!-- Project 3: Bekirin Gazabı -->
+                <!-- Project 3: Angry Bekir -->
                 <article class="card">
                     <div>
                         <div class="card-header">
-                            <h3 class="card-title">Bekirin Gazabı</h3>
+                            <h3 class="card-title">Angry Bekir: Cheat & Shoot FPS</h3>
                             <span class="platform-pill">Android</span>
                         </div>
                         <p class="card-desc">
@@ -353,7 +316,7 @@
                         </div>
                     </div>
                     <div class="card-links">
-                        <a href="YOUR_BEKIRIN_GAZABI_PLAY_STORE_URL" target="_blank" rel="noopener">Google Play →</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.kosuge.angrybekir" target="_blank" rel="noopener">Google Play →</a>
                     </div>
                 </article>
 
@@ -361,7 +324,7 @@
                 <article class="card">
                     <div>
                         <div class="card-header">
-                            <h3 class="card-title">Zikirmatik 3D</h3>
+                            <h3 class="card-title">Zikr Counter: 3D Real Dhikr</h3>
                             <span class="platform-pill">Android</span>
                         </div>
                         <p class="card-desc">
@@ -374,7 +337,7 @@
                         </div>
                     </div>
                     <div class="card-links">
-                        <a href="YOUR_ZIKIRMATIK_PLAY_STORE_URL" target="_blank" rel="noopener">Google Play →</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.kosuge.zikrcounter3d" target="_blank" rel="noopener">Google Play →</a>
                     </div>
                 </article>
 
@@ -382,7 +345,7 @@
         </main>
 
         <footer>
-            <p>© 2026 KosugeDev · Built with clean HTML & CSS</p>
+            <p>© 2026 KosugeDev</p>
         </footer>
     </div>
 </body>
